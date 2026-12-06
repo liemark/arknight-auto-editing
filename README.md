@@ -1,3 +1,4 @@
+引流一下还在维护的版本：https://github.com/kouekikin24/arknight-auto-editing-v2
 # arknight-auto-editing
 ![alt text](https://github.com/liemark/arknight-auto-editing/blob/main/README.png)  
 明日方舟可视化剪暂停与变速工具  
